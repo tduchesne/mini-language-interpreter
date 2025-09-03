@@ -1,0 +1,7 @@
+{
+    a = + 7 * (6 - 2) / (4) ;
+    b = a + 18 + 19 ;
+
+    read("La taille : " , x) ;
+    print("Resultat : " + a) ;
+}

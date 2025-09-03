@@ -1,0 +1,23 @@
+{
+    a = 15 ;
+    b = a + 18 ;
+    if (a != 2 ) then {
+        c = 15 ;
+        e = b-c ;
+    }
+
+    while (a != 0 ) {
+        f = 18 ;
+        if (f ==10) then {
+            e=5;
+            read("La taille : " , x) ;
+            if (x != 19) then {
+                x = (a + 12) * 53 ;
+            }
+            else {
+                z = (a + 12) / (78 - (a + b));
+            }
+        }
+    }
+    print("Resultat : " + a) ;
+}
